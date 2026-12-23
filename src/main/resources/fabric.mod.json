@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "meccha_crafterleon",
+	"version": "${version}",
+	"name": "Meccha Crafterleon",
+	"description": "Pomaluj sie, wtop w otoczenie i nie daj sie znalezc.",
+	"license": "MIT",
+	"icon": "assets/meccha_crafterleon/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["pl.meccha.Meccha"],
+		"client": ["pl.meccha.client.MecchaClient"]
+	},
+	"mixins": [{ "config": "meccha_crafterleon.client.mixins.json", "environment": "client" }],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
